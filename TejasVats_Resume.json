@@ -1,0 +1,68 @@
+{
+  "name": "Tejas Vats",
+  "contact": {
+    "email": "tejasvats@gmail.com",
+    "phone": "+91-8800458559",
+    "linkedin": "linkedin.com/in/tejas-vats-8467a8265",
+    "github": "github.com/TejasVats"
+  },
+  "skills": {
+    "programming": ["JavaScript", "Python", "MySQL", "MongoDB", "Node.js", "Express.js"],
+    "web_development": ["HTML", "CSS", "Bootstrap", "Bulma CSS", "Responsive Design"],
+    "frameworks_libraries": ["pandas", "NumPy", "matplotlib", "Seaborn"],
+    "cloud": ["AWS", "Microsoft Azure"],
+    "tools": ["VS Code", "IntelliJ", "WebStorm", "Git", "GitHub", "Salesforce CRM"]
+  },
+  "experience": [
+    {
+      "company": "Salesforce",
+      "title": "Salesforce Developer Intern",
+      "duration": "May 2024 – June 2024",
+      "responsibilities": [
+        "Developed and optimized business workflows using Salesforce Lightning and CRM tools.",
+        "Enhanced application performance and user experience."
+      ]
+    },
+    {
+      "company": "Next24Tech",
+      "title": "Web Developer Intern",
+      "duration": "May 2024 – July 2024",
+      "responsibilities": [
+        "Built and maintained static and responsive web layouts for portfolio, e-commerce, and e-learning platforms using HTML, CSS, JavaScript."
+      ]
+    },
+    {
+      "company": "Wipro",
+      "title": "Cloud Intern",
+      "duration": "Sep 2024 – Oct 2024",
+      "responsibilities": [
+        "Deployed and managed Azure Active Directory and user security policies."
+      ]
+    }
+  ],
+  "education": {
+    "degree": "B.Tech",
+    "field": "Computer Science and Engineering",
+    "institution": "Amity University, Noida",
+    "gpa": "7.18",
+    "graduation_year": "2025"
+  },
+  "projects": [
+    {
+      "title": "Cardiomegaly Detection using CNN",
+      "description": "Improved X-ray diagnostic accuracy using deep learning and advanced image augmentation."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Salesforce Certified Developer",
+      "issuer": "Salesforce",
+      "date": "July 2024"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco",
+      "date": "May 2025"
+    }
+  ]
+}
