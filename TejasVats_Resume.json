@@ -1,68 +1,160 @@
 {
-  "name": "Tejas Vats",
-  "contact": {
-    "email": "tejasvats@gmail.com",
-    "phone": "+91-8800458559",
-    "linkedin": "linkedin.com/in/tejas-vats-8467a8265",
-    "github": "github.com/TejasVats"
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Tejas Vats",
+    "label": "Computer Science Graduate & Full-Stack Developer",
+    "email": "Tejasvats@gmail.com",
+    "phone": "+91 8800458559 / +91 9717971401",
+    "summary": "Computer Science graduate (B.Tech, June 2025) with hands-on backend development experience in JavaScript, Node.js, Express.js, and MongoDB. Built and shipped full-stack applications including a real-time messaging system using WebSockets and REST APIs, and a CNN-based image classification model in Python. Comfortable across the stack with working knowledge of React.js, AWS, and Microsoft Azure. Quick learner with experience spanning backend development, applied machine learning, and CRM platform tooling.",
+    "location": {
+      "city": "Faridabad",
+      "countryCode": "IN",
+      "region": "Haryana"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Tejas Vats",
+        "url": ""
+      },
+      {
+        "network": "GitHub",
+        "username": "Tejas Vats",
+        "url": ""
+      }
+    ]
   },
-  "skills": {
-    "programming": ["JavaScript", "Python", "MySQL", "MongoDB", "Node.js", "Express.js"],
-    "web_development": ["HTML", "CSS", "Bootstrap", "Bulma CSS", "Responsive Design"],
-    "frameworks_libraries": ["pandas", "NumPy", "matplotlib", "Seaborn"],
-    "cloud": ["AWS", "Microsoft Azure"],
-    "tools": ["VS Code", "IntelliJ", "WebStorm", "Git", "GitHub", "Salesforce CRM"]
-  },
-  "experience": [
+  "work": [
     {
-      "company": "Salesforce",
-      "title": "Salesforce Developer Intern",
-      "duration": "May 2024 – June 2024",
-      "responsibilities": [
-        "Developed and optimized business workflows using Salesforce Lightning and CRM tools.",
-        "Enhanced application performance and user experience."
+      "name": "Trigent Software Inc.",
+      "position": "Technical Engineer",
+      "location": "Gurugram, India",
+      "startDate": "2026-01",
+      "endDate": "2026-03",
+      "highlights": [
+        "Provided technical support and troubleshooting for network services and computer hardware, resolving connectivity, hardware, and system issues for end users.",
+        "Applied computer networking fundamentals (LAN/WAN, connectivity diagnostics) to identify and resolve infrastructure-level issues.",
+        "Followed IT Service Management (ITSM) processes for incident logging, escalation, and resolution tracking."
       ]
     },
     {
-      "company": "Next24Tech",
-      "title": "Web Developer Intern",
-      "duration": "May 2024 – July 2024",
-      "responsibilities": [
-        "Built and maintained static and responsive web layouts for portfolio, e-commerce, and e-learning platforms using HTML, CSS, JavaScript."
-      ]
-    },
-    {
-      "company": "Wipro",
-      "title": "Cloud Intern",
-      "duration": "Sep 2024 – Oct 2024",
-      "responsibilities": [
-        "Deployed and managed Azure Active Directory and user security policies."
+      "name": "Next24Tech",
+      "position": "Web Development Intern",
+      "location": "Nagpur, India",
+      "startDate": "2024-05",
+      "endDate": "2024-07",
+      "highlights": [
+        "Built responsive, user-friendly front-end layouts for three client platforms: a portfolio site, an e-commerce site, and an e-learning platform using HTML, CSS, and JavaScript.",
+        "Developed static pages across multiple platforms, strengthening front-end fundamentals in preparation for full-stack development work."
       ]
     }
   ],
-  "education": {
-    "degree": "B.Tech",
-    "field": "Computer Science and Engineering",
-    "institution": "Amity University, Noida",
-    "gpa": "7.18",
-    "graduation_year": "2025"
-  },
+  "education": [
+    {
+      "institution": "Amity University",
+      "area": "Computer Science & Engineering",
+      "studyType": "B.Tech",
+      "location": "Noida, UP",
+      "endDate": "2025-06",
+      "score": "7.18/10 CGPA"
+    },
+    {
+      "institution": "Ryan International School",
+      "area": "CBSE",
+      "studyType": "Class XII",
+      "location": "Faridabad, Haryana",
+      "endDate": "2021-07",
+      "score": "83%"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Salesforce Developer Virtual Internship - Completion Credential",
+      "date": "2024",
+      "issuer": "SmartInternz"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Python",
+        "Kotlin"
+      ]
+    },
+    {
+      "name": "Backend & APIs",
+      "keywords": [
+        "Node.js",
+        "Express.js",
+        "REST API Development",
+        "JWT Authentication",
+        "WebSockets"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "MongoDB",
+        "MySQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Cloud Platforms",
+      "keywords": [
+        "AWS",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Bulma"
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "IntelliJ",
+        "WebStorm",
+        "Cursor",
+        "Android Studio"
+      ]
+    }
+  ],
   "projects": [
     {
-      "title": "Cardiomegaly Detection using CNN",
-      "description": "Improved X-ray diagnostic accuracy using deep learning and advanced image augmentation."
-    }
-  ],
-  "certifications": [
-    {
-      "name": "Salesforce Certified Developer",
-      "issuer": "Salesforce",
-      "date": "July 2024"
+      "name": "SwiftTalk Real-Time Chat Application",
+      "description": "Built a full-stack real-time messaging application with a separate frontend and backend, using WebSockets for live communication alongside REST APIs for user registration, secure login, and profile updates.",
+      "highlights": [
+        "Designed MongoDB data models to store and manage user chat data efficiently, and configured the complete local development setup for client-server communication."
+      ],
+      "keywords": [
+        "Node.js",
+        "Express.js",
+        "React.js",
+        "WebSockets",
+        "MongoDB"
+      ]
     },
     {
-      "name": "Introduction to Cybersecurity",
-      "issuer": "Cisco",
-      "date": "May 2025"
+      "name": "Cardiomegaly Detection Chest X-Ray Classification",
+      "description": "Built and trained a CNN-based image classification model to detect cardiomegaly from chest X-ray images, applying transfer learning and data augmentation to improve model accuracy.",
+      "keywords": [
+        "Python",
+        "CNN"
+      ]
     }
   ]
 }
